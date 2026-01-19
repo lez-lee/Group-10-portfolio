@@ -1,0 +1,103 @@
+body {
+  font-family: Georgia, serif;
+  background-color: #f8f4ef;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 30px;
+}
+
+.folders {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+.folder img {
+  width: 140px;
+}
+
+.folder p {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.folder {
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.folder:hover {
+  transform: scale(1.08);
+}
+
+body {
+  background-color: #f5efe6;
+  background-image: url("images/paper-texture.png");
+  background-repeat: repeat;
+  font-family: Georgia, serif;
+  text-align: center;
+  padding: 40px;
+  color: #3e2f1c;
+}
+
+/* BACK BUTTON */
+.back {
+  display: inline-block;
+  margin-bottom: 20px;
+  text-decoration: none;
+  color: #6b4f3a;
+  font-size: 18px;
+}
+
+/* WORK IMAGE */
+.work {
+  width: 60%;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  margin: 20px 0;
+}
+
+/* TEXT */
+.text {
+  font-size: 16px;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* STICKERS */
+.sticker {
+  position: fixed;
+  width: 80px;
+  opacity: 0.9;
+}
+
+.top-left {
+  top: 20px;
+  left: 20px;
+}
+
+.top-right {
+  top: 20px;
+  right: 20px;
+}
+
+.bottom-left {
+  bottom: 20px;
+  left: 20px;
+}
+
+.bottom-right {
+  bottom: 20px;
+  right: 20px;
+}
+
+p {
+  margin-bottom: 20px;   /* space between paragraphs */
+  line-height: 1.6;      /* makes reading easier */
+}
+
+
